@@ -1,0 +1,64 @@
+WEIGHT-STATIONARY INT8 SYSTOLIC ARRAY ACCELERATOR
+IMPLEMENTATION VERIFICATION RECORD
+
+Tool: LibreLane
+Technology: SKY130A
+Implementation Run: opt_v2_full
+Stage: 55-openroad-stapostpnr
+
+========================================
+1. CORE AREA
+========================================
+        "design__instance__area": 57805.4,
+        "design__die__area": 66561.1,
+        "design__core__area": 57805.4,
+        "design__instance__utilization": 0.547013,
+
+========================================
+2. POST-ROUTE SETUP TIMING
+========================================
+max_ff_n40C_1v95: +6.833792 ns
+max_ss_100C_1v60: +0.129226 ns
+max_tt_025C_1v80: +4.947139 ns
+min_ff_n40C_1v95: +6.979526 ns
+min_ss_100C_1v60: +0.510714 ns
+min_tt_025C_1v80: +5.170647 ns
+nom_ff_n40C_1v95: +6.917987 ns
+nom_ss_100C_1v60: +0.340833 ns
+nom_tt_025C_1v80: +5.074162 ns
+
+========================================
+3. POST-ROUTE POWER
+========================================
+Corner: max_ff_n40C_1v95
+Total                3.684378e-03 4.223289e-03 5.754780e-08 7.907725e-03 100.0%
+Corner: max_ss_100C_1v60
+Total                2.706841e-03 2.815955e-03 1.517852e-05 5.537974e-03 100.0%
+Corner: max_tt_025C_1v80
+Total                3.350074e-03 3.576926e-03 3.159078e-08 6.927032e-03 100.0%
+Corner: min_ff_n40C_1v95
+Total                3.679382e-03 4.003190e-03 5.754780e-08 7.682630e-03 100.0%
+Corner: min_ss_100C_1v60
+Total                2.706544e-03 2.667770e-03 1.517852e-05 5.389492e-03 100.0%
+Corner: min_tt_025C_1v80
+Total                3.348084e-03 3.389382e-03 3.159078e-08 6.737498e-03 100.0%
+Corner: nom_ff_n40C_1v95
+Total                3.681617e-03 4.109445e-03 5.754780e-08 7.791120e-03 100.0%
+Corner: nom_ss_100C_1v60
+Total                2.706824e-03 2.739310e-03 1.517852e-05 5.461312e-03 100.0%
+Corner: nom_tt_025C_1v80
+Total                3.349150e-03 3.479922e-03 3.159078e-08 6.829104e-03 100.0%
+
+========================================
+4. LOR FIGURE VERIFICATION
+========================================
+Core Area:       57805.4 um2
+Timing Slack:    +0.129226 ns
+Power:           7.907725 mW
+
+Rounded LOR Values:
+Core Area:       57805.4 um2
+Timing Slack:    +0.129 ns
+Power:           7.91 mW
+
+Source: opt_v2_full/55-openroad-stapostpnr
